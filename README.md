@@ -22,6 +22,8 @@ Para utilizar o recurso de redução de ruido é necessário baixar os arquivos 
 
 - Ubuntu 26.04 ou superior
 - ffmpeg
+- pulseaudio-utils
+- x11-xserver-utils
 
 ## 👤 Autor
 
