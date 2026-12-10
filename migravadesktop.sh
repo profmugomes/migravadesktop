@@ -7,10 +7,10 @@
 
 gravar_desktop() {
     # -------------- Configuração --------------
-    
     OUTPUT_FILE="gravacao_$(date +%Y%m%d_%H%M%S).mp4"
 
-    # Ajuste INRES e VGA_OFFSET conforme a saída de: xrandr
+    # Adicione a resolução do monitor e posição do monitor que deseja utilizar
+    # Consulte através do comando:  xrandr | grep " connected"
     # Exemplo: se o VGA tem 1360x768 e está à direita de um painel 1360x768, use +1360,0
     INRES=""
     VGA_OFFSET="+0,0"
@@ -29,10 +29,9 @@ gravar_desktop() {
     AUDIO_B="160k"
 
     # Substitua pelo nome exato do microfone e do audio desktop
-    # Obtenha através do comando: pactl list sources short
+    # Consulte através do comando: pactl list sources short
     WEBCAM_AUDIO_SRC=""
     AUDIO_DESKTOP_SRC=""
-    
     # -------------- /Configuração --------------
 
     ffmpeg -f x11grab -s "$INRES" -r "$FPS" -i ":0.0${VGA_OFFSET}" \
