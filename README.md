@@ -12,6 +12,10 @@ Dentro do arquivo gravacao.sh você encontrará uma função chamada `gravar_des
 
 Lembre-se de preencher as informações corretamente, caso contrário não funcionará.
 
+### Filtros
+
+Para utilizar o recurso de redução de ruido é necessário baixar os arquivos do repositório [arnndn-models](https://github.com/profmugomes/arnndn-models) e colocar na mesma pasta do projeto.
+
 ## Requerimento do Sistema
 
 ### Linux
